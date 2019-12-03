@@ -2,10 +2,12 @@ Welcome to the Project-Trident wiki!
 
 Details about Project Trident based on Void Linux:
 
-| Subsystem | Used | Default Setup | CLI Config | GUI Config | Notes |
-|:--:|:--:|:--:|:--:|:--:|:--:|
-| Firewall | nftables | Open-out, closed-in | /etc/nftables.conf , templates in /etc/firewall-conf/*.conf | TO-DO | |
-| Networking | dhcpcd | Comes from Void Linux | /etc/dhcpcd.conf | TO-DO | |
-| NTP (Time sync) | openntpd | Sync on network connect (dhcpcd hook) | /etc/ntpd.conf | NONE | |
-| SSL | LibreSSL | Comes from Void Linux | NONE | NONE | |
-
+## System Infrastructure
+| Subsystem | Used For | Utility | Default Setup | CLI Config | GUI Config | Notes |
+|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+| Filesystem | Saves and manages data on disk | OpenZFS | | | | |
+| Firewall |System security from network intrusion| nftables | Open-out, closed-in | /etc/nftables.conf , templates in /etc/firewall-conf/*.conf | TO-DO | |
+| IP/Routing | Network connection and access |dhcpcd | Comes from Void Linux | /etc/dhcpcd.conf | TO-DO | |
+| NTP|Clock accuracy and synchronization | openntpd | Sync on network connect (dhcpcd hook) | /etc/ntpd.conf | NONE | |
+| SSL | Required for encryption in most things | LibreSSL | Comes from Void Linux | NONE | NONE | |
+| Scheduled Tasks | Setup periodic schedules for system tasks | dcron | | | | |
