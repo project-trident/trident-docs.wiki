@@ -5,6 +5,7 @@ Loose roadmap for Trident development work, broken down by task.
  - New service manager (gui)
  - New package manager (gui)
  - New update manager (gui)
+ - New firewall manager (gui)
 
 **1.0 Release** [Target: End of Jan 2020]
  - Lumina update with Void-Linux system integrations enabled
