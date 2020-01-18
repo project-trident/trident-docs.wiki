@@ -11,3 +11,6 @@ Details about Project Trident based on Void Linux:
 | NTP|Clock accuracy and synchronization | openntpd | Sync on network connect (dhcpcd hook) | /etc/ntpd.conf | NONE | |
 | SSL | Required for encryption in most things | LibreSSL | Comes from Void Linux | NONE | NONE | |
 | Scheduled Tasks | Setup periodic schedules for system tasks | dcron | | | | |
+
+## Known Hardware Tweaks
+Some hardware/laptops may need specific tweaks to get everything working. See the [Hardware Tweaks Page](https://github.com/project-trident/trident-docs/wiki/Known-tweaks-for-specific-hardware) find or add these types of fixes.
