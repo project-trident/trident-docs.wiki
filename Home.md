@@ -13,4 +13,4 @@ Details about Project Trident based on Void Linux:
 | Scheduled Tasks | Setup periodic schedules for system tasks | dcron | | | | |
 
 ## Known Hardware Tweaks
-Some hardware/laptops may need specific tweaks to get everything working. See the [Hardware Tweaks Page](https://github.com/project-trident/trident-docs/wiki/Known-tweaks-for-specific-hardware) find or add these types of fixes.
+Some hardware/laptops may need specific tweaks to get everything working. See the [Hardware Tweaks Page](https://github.com/project-trident/trident-docs/wiki/Known-tweaks-for-specific-hardware) for information about these types of fixes.
