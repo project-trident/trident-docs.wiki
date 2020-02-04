@@ -54,7 +54,7 @@ And installs the following utilities:
 This is the full graphical-desktop system setup package. It will automatically include the trident-core package for the base system setup, and will add the following tools/subsystems for graphical desktop usage:
 
 * Graphical subsystems (Xorg/X11)
-   * mesa-dri is install for enhanced graphics (OpenGL support) out of box
+   * mesa-dri is installed for enhanced graphics (OpenGL support) out of box
    * Custom graphics drivers will still need to be installed for your particular hardware.
    * fbdev driver is included as a last-ditch fallback for graphics support until a better driver is installed.
    * Common packages for graphics drivers: xf86-video-amdgpu, nvidia, nvidia390, nvidia340, bumblebee
@@ -65,7 +65,6 @@ This is the full graphical-desktop system setup package. It will automatically i
 * Audio system setup (pulseaudio is primary - alsa and others setup to forward to pulseaudio as needed)
 * Graphical terminal (qterminal)
 * Graphical sudo (qsudo)
-xorg-minimal mesa-dri xf86-video-fbdev qterminal qsudo compton xrandr libdvdcss pulseaudio pavucontrol gst-libav sddm
 * trident-login: Post-login, pre-desktop initialization framework with pre-logout hooks.
    * Used for many desktop setup routines before the desktop itself launches: localization, standards support, highDPI support, audio setup
 * trident-desktopinit (script which performs the system setup: automatically run after package is installed)
