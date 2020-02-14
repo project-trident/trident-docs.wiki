@@ -11,6 +11,13 @@ Project Trident provides a pre-assembled repository configuration file within th
 cd /etc/xbps.d &&  wget https://project-trident.org/repo/conf/trident.conf
 ```
 
+### Step 1b : Set repo file permissions
+In order to search the repositories with user permissions, you will need to set the new repository file as "readable" by everyone.
+
+```
+chmod 644 /etc/xbps.d/trident.conf
+```
+
 ### Step 2: Sync the repository
 This will fetch all the information about the repository to your local system so that it can be used for browsing/installing packages later.
 
