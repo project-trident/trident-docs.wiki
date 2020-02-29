@@ -32,7 +32,7 @@ now type;
 sudo lte /var/spool/cron/root
 ```
 
-Copy and paste the following;
+Copy and paste the following (replace *john* with your user name);
 
 ```
 0 0,2,4,6,8,10,12,14,16,18,20,22 * * * /usr/home/john/bin/snapshot.sh
