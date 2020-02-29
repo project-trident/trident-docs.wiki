@@ -15,9 +15,11 @@ NTFS: `sudo ntfs-3g /dev/da0s1 /media/usbstick -o ro,uid=1001,gid=1001`
 
 
 # create a snapshot
+
 `zfs snapshot -r trident/usr/home/@migration`
 
 # Send to file
+
 `zfs send -R trident/usr/home@migration > /mnt/USBstick/tridenthomedir.zfs`
 
 Now the USB Stick contains a replica of your main_pool as it appeared at the moment when you took the snapshot.  Take this over to the computer you wish to import your pool and plug in your external drive and mount it.
@@ -29,4 +31,5 @@ Now the USB Stick contains a replica of your main_pool as it appeared at the mom
 `zfs receive -F < tridenthomedir.zfs`
 
 #Reboot
+
 `sudo reboot`
