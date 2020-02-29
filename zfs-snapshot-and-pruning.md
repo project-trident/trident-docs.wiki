@@ -1,39 +1,45 @@
-PLEASE NOTE: I am using trident as the zpool name, adjust as you need to
+PLEASE NOTE: I am using trident as the zpool name, adjust as you need to for those wishing to take automatic snapshots of the `~/HOME` directory.
 
-for those wishing to take automatic snapshots of the ~/HOME directory.
+First install `zfs-prune-shapshots`. Either using *octoxbps* or command line
 
-first install zfs-prune-shapshots. either using octoxbps or command line
+This will clean out ONLY the `~/HOME` snapshots.
 
-This will clean out ONLY the ~/HOME snapshots.
+Open a terminal and type the following;
 
-open a terminal and type the following;
-
+```
 mkdir bin
 touch bin/snapshot.sh
 chmod 744 bin/snapshot.sh
 lte bin/snapshot.sh
+```
 
 now copy and paste the following into the file;
 
+```
 #!/bin/sh
 ## working - all of /home
 # /bin/zfs snapshot -r trident/home@`date +"%F"-"%H":"%M"`
 ## working -  /home/$USER
 /bin/zfs snapshot -r trident/home/john@`date +"%F"-"%H":"%M"`
+```
 
-note there are two options. 1 for all of ~/HOME, the other for your users ~/HOME only. Save the file  and close
+Note there are two options. 1 for all of `~/HOME`, the other for your users `~/HOME` only. Save the file  and close
 
 now type;
 
+```
 sudo lte /var/spool/cron/root
+```
 
-copy and paste the following;
+Copy and paste the following;
 
+```
 0 0,2,4,6,8,10,12,14,16,18,20,22 * * * /usr/home/john/bin/snapshot.sh
 0 3 * * * /bin/zfs-prune-snapshots -v  1w trident/home >> /var/log/snapshot.log
+```
 
-the top line takes a snapshot of your ~/HOME every two hours. And the bottom line will delete the snapshot(s) after a week.
+The top line takes a snapshot of your `~/HOME` every two hours. And the bottom line will delete the snapshot(s) after a week.
 
 Save and close the text editor.
 
-this should start snapshotting your system every 2 hours
+This should start snapshotting your system every 2 hours.
