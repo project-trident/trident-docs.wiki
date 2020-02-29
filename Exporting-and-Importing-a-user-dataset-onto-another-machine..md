@@ -25,8 +25,9 @@ NTFS: `sudo ntfs-3g /dev/da0s1 /media/usbstick -o ro,uid=1001,gid=1001`
 Now the USB Stick contains a replica of your main_pool as it appeared at the moment when you took the snapshot.  Take this over to the computer you wish to import your pool and plug in your external drive and mount it.
 
 # Receieve from file 
-** You cannot be logged in as the user who's home directory you are importing.**
-** This will completely overwrite the /usr/home directory.  Any changes that were made previously, will need to be reapplied after you receive the older dataset. **
+
+*** You cannot be logged in as the user who's home directory you are importing.***
+*** This will completely overwrite the /usr/home directory.  Any changes that were made previously, will need to be reapplied after you receive the older dataset. ***
 
 `zfs receive -F < tridenthomedir.zfs`
 
