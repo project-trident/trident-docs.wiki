@@ -26,8 +26,9 @@ Now the USB Stick contains a replica of your main_pool as it appeared at the mom
 
 # Receieve from file 
 
-*** You cannot be logged in as the user who's home directory you are importing.***
-*** This will completely overwrite the /usr/home directory.  Any changes that were made previously, will need to be reapplied after you receive the older dataset. ***
+**You cannot be logged in as the user who's home directory you are importing.**
+
+**This will completely overwrite the /usr/home directory.  Any changes that were made previously, will need to be reapplied after you receive the older dataset.**
 
 `zfs receive -F < tridenthomedir.zfs`
 
