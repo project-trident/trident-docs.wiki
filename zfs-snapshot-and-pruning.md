@@ -7,10 +7,10 @@ This will clean out ONLY the `~/HOME` snapshots.
 Open a terminal and type the following;
 
 ```
-mkdir bin
-touch bin/snapshot.sh
-chmod 744 bin/snapshot.sh
-lte bin/snapshot.sh
+mkdir  /usr/home/$USER/bin
+touch /usr/home/$USERbin/snapshot.sh
+chmod 744 /usr/home/$USERbin/snapshot.sh
+lte /usr/home/$USER/bin/snapshot.sh
 ```
 
 now copy and paste the following into the file;
@@ -20,6 +20,7 @@ now copy and paste the following into the file;
 ## working - all of /home
 # /bin/zfs snapshot -r trident/home@`date +"%F"-"%H":"%M"`
 ## working -  /home/$USER
+# replace john with your user name
 /bin/zfs snapshot -r trident/home/john@`date +"%F"-"%H":"%M"`
 ```
 
