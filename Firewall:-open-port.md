@@ -7,7 +7,7 @@ These instructions only work for a release > 20.02. For an older release you can
 
 After a fresh install of *Project Trident* there is an active firewall configured that enables any outgoing network traffic but denies any incoming traffic. That's a safe point to start from, but maybe you want to `ssh` into your machine, so at least one port must be opened up.
 
-*Nftables* is used a the firewall and the default firewall settings are configured in the file `/etc/firewall-conf/open-out.conf`. **Do not** make any changes here, this file may well be overwritten with future updates!
+*Nftables* is used as the firewall and the default firewall settings are configured in the file `/etc/firewall-conf/open-out.conf`. **Do not** make any changes here, this file may well be overwritten with future updates!
 
 But from inside this file all `custom-*.conf` files in the same directory are included. There also is a sample file to get you started.
 
