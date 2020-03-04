@@ -9,7 +9,7 @@ Open a terminal and type the following;
 ```
 mkdir  /usr/home/$USER/bin
 touch /usr/home/$USERbin/snapshot.sh
-chmod 744 /usr/home/$USERbin/snapshot.sh
+chmod 744 /usr/home/$USER/bin/snapshot.sh
 lte /usr/home/$USER/bin/snapshot.sh
 ```
 
