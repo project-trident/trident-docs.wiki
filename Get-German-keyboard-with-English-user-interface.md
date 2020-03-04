@@ -5,12 +5,14 @@ To get an English UI with German keyboard, I followed the [Void wiki](https://wi
   ```
   sudo su -
   ```
-- Uncomment the wanted locales in the system
+- Edit `/etc/default/libc-locales`, uncomment the wanted locales in the system
 
   ```
   sed -i -e 's/^#de_DE.UTF-8 UTF-8/de_DE.UTF-8 UTF-8/g' /etc/default/libc-locales
   sed -i -e 's/^#en_US.UTF-8 UTF-8/en_US.UTF-8 UTF-8/g' /etc/default/libc-locales
   ```
+  
+  Of course you can use the editor of your choice in doing so.
 - Write `/etc/locale.conf` and set everything to German, except `LANG` and `LC_MESSAGES`
 
   ```
