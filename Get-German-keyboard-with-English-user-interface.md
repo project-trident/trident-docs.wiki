@@ -43,7 +43,7 @@ To get an English UI with German keyboard, I followed the [Void wiki](https://wi
 Now, there are the Umlauts in qterm, xterm and the "real TTY" aka ALT+F2. This should probably work with other combinations of locales, too.
 
 
-# X11 #
+# Display Manager #
 
 Project trident uses as display manager and right now it only supports an us keyboard in the login screen.
 
