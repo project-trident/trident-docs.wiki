@@ -41,3 +41,27 @@ To get an English UI with German keyboard, I followed the [Void wiki](https://wi
   ```
 
 Now, there are the Umlauts in qterm, xterm and the "real TTY" aka ALT+F2. This should probably work with other combinations of locales, too.
+
+
+# X11 #
+
+Project trident uses as display manager and right now it only supports an us keyboard in the login screen.
+
+- To change that to a German keyboard, become `root`
+
+  ```
+  sudo su -
+  ```
+- Insert a line in one of the sddm startup scripts
+  
+  ```
+  grep --quiet setxkbmap /usr/share/sddm/scripts/Xsetup || echo 'setxkbmap de' >> /usr/share/sddm/scripts/Xsetup
+  # validate
+  cat /usr/share/sddm/scripts/Xsetup
+  #!/bin/sh
+  # Xsetup - run as root before the login dialog appears
+  setxkbmap de
+  ```
+- Reboot the machine.
+
+Now you are greeted with a little German flag and keyboard layout.
