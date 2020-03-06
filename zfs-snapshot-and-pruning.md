@@ -1,6 +1,14 @@
 PLEASE NOTE: I am using trident as the zpool name, adjust as you need to for those wishing to take automatic snapshots of the `~/HOME` directory.
 
-First install `zfs-prune-shapshots`. Either using *octoxbps* or command line
+First install `zfs-prune-snapshots`.
+
+- Either using *octoxbps* or
+- command line:
+
+  ```
+  sudo xbps-install -Sy zfs-prune-snapshots
+  ```
+
 
 This will clean out ONLY the `~/HOME` snapshots.
 
