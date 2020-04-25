@@ -2,6 +2,7 @@
 
 - **Lenovo Laptops**
 - **Intel NUC (NUC7I3BNH)**
+- **Asus TUF Z390-PRO GAMING**
 
 
 If the pulseaudio mixer only reports a "dummy" output device available, then the audio device order may need to be reversed.
