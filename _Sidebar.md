@@ -14,6 +14,6 @@
 * [ZFS Send and Receive](A-quick---dirty-zfs-send-&-receive-(back-and-restore))
 * [Exporting/Importing Datasets](Exporting-and-Importing-a-user-dataset-onto-another-machine)
 ### General How-To's
-* [Changing a file Owner](Changing-default-uuid)
+* [Changing a file Ownership](Changing-default-uuid)
 * [Converting an install to PT](Converting-an-install-to-Project-Trident)
 * [Get German Keyboard with English Interface](Get-German-keyboard-with-English-user-interface)
