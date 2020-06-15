@@ -7,6 +7,7 @@
 * [Useful Void Links](Useful-Void-links)
 ### Terminal-based Configuration
 * [Firewall](Firewall---open-port)
+* [System Updates](Performing-System-Updates-(CLI))
 ### Graphical Configuration
 * [Networking](trident-networkmgr)
 ### ZFS References
