@@ -13,7 +13,7 @@ If the pulseaudio mixer only reports a "dummy" output device available, then the
 
 In some cases, on some Dell computers, a user will have NO wifi, double check the bios setting. 
 
-In one case there is a "kill switch" option. Uncheck those settings, save, and you should be good.
+In one case there is a "kill switch" option. Uncheck those settings, save, and you should be good. (Dell Latitude E7440)
 
 In another case, the Wifi settings had been unchecked, along with the "Enable UEFI Network stack" was disabled. After rechecking that box, everything was good. (Dell latitude E7470)
 
