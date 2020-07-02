@@ -15,6 +15,6 @@ In some cases, on some Dell computers, a user will have NO wifi, double check th
 
 In one case there is a "kill switch" option. Uncheck those settings, save, and you should be good.
 
-In another case, the Wifi settings had been unchecked. After rechecking that box, everything was good.
+In another case, the Wifi settings had been unchecked, along with the "Enable UEFI Network stack" was disabled. After rechecking that box, everything was good.
 
 This seems to be more of an issue with the 5.7 kernel than the 5.4 kernel
