@@ -11,10 +11,17 @@ If the pulseaudio mixer only reports a "dummy" output device available, then the
 
 # No Wi-Fi on some Dell computers
 
-In some cases, on some Dell computers, a user will have NO wifi, double check the bios setting. 
+**Seen In:**
 
-In one case there is a "kill switch" option. Uncheck those settings, save, and you should be good. (Dell Latitude E7440)
+- **Dell Latitude E7440**
+- **Dell Latitude E7470**
 
-In another case, the Wifi settings had been unchecked, along with the "Enable UEFI Network stack" was disabled. After rechecking that box, everything was good. (Dell latitude E7470)
+If Trident/Void reports that no wifi devices are available, but you can see the little wifi light flicker on/off during bootup, there there might be a BIOS-level hardware switch enabled which is preventing the device from being accessible to Trident. This seems to be more of an issue with the newer 5.7 Linux kernel than the 5.4 Linux kernel.
 
-This seems to be more of an issue with the 5.7 kernel than the 5.4 kernel
+**Solution:**
+
+* Bootup the system and hit the keyboard button to open up the system BIOS ("F2", but sometimes "delete" or "F12")
+* Look for a setting in the BIOS with one of these names
+   * "Kill Switch" (relating to wifi/network devices): Make sure this **is not** enabled.
+   * "Enable UEFI Network stack": Make sure this **is** enabled.
+* Save your settings and bootup the system again.
