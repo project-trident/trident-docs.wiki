@@ -5,6 +5,7 @@
 * [Roadmap](roadmap)
 * [Hardware Tweaks](Known-tweaks-for-specific-hardware)
 * [Useful Void Links](Useful-Void-links)
+* [Package Management Tricks](Package-Management-Tricks)
 ### Terminal-based Configuration
 * [Firewall](Firewall---open-port)
 * [System Updates](Performing-System-Updates-(CLI))
