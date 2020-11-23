@@ -3,6 +3,7 @@ Useful reading material that should be useful once we make the switch over. They
 Useful void  links, in no particular order;
 
 ***new***  If you want to use flatpaks on your system
+
 https://flatpak.org/setup/Void%20Linux/
 
 https://wiki.voidlinux.org/Rosetta_stone
