@@ -12,9 +12,9 @@ If the pulseaudio mixer only reports a "dummy" output device available, then the
 
 # Nvidia driver doesn't work
 
-Nvidia drivers often will not work on Project Trident out of the box due to Nvidia drivers in the ZFSBootMenu initramfs. To fix this, create `/etc/zfsbootmenu/dracut.conf.d/nvidia.conf` with a line with these contents: `omit_drivers+=" nouveau nvidia "`.
+Nvidia drivers often will not work on Project Trident out of the box due to Nvidia drivers in the ZFSBootMenu initramfs. 
 
-Then do `sudo generate-zbm` and reboot.
+**Solution:** To fix this, create `/etc/zfsbootmenu/dracut.conf.d/nvidia.conf` with a line with these contents: `omit_drivers+=" nouveau nvidia "`. Then do `sudo generate-zbm` and reboot.
 
 #  No Wi-Fi on some Dell computers
 
