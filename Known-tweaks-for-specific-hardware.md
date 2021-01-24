@@ -3,13 +3,20 @@
 - **Lenovo Laptops**
 - **Intel NUC (NUC7I3BNH)**
 - **Asus TUF Z390-PRO GAMING**
+- **Omen AX-250 laptops**
 
 
 If the pulseaudio mixer only reports a "dummy" output device available, then the audio device order may need to be reversed.
 
 **Solution:** Run as root: `echo "options snd_hda_intel index=1,0" >> /etc/modprobe.d/alsa.conf`then reboot the computer.
 
-# No Wi-Fi on some Dell computers
+# Nvidia driver doesn't work
+
+Nvidia drivers often will not work on Project Trident out of the box due to Nvidia drivers in the ZFSBootMenu initramfs. To fix this, create `/etc/zfsbootmenu/dracut.conf.d/nvidia.conf` with a line with these contents: `omit_drivers+=" nouveau nvidia "`.
+
+Then do `sudo generate-zbm` and reboot.
+
+#  No Wi-Fi on some Dell computers
 
 **Seen In:**
 
