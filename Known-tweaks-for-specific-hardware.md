@@ -12,7 +12,7 @@ If the pulseaudio mixer only reports a "dummy" output device available, then the
 
 # Nvidia driver doesn't work
 
-Nvidia drivers often will not work on Project Trident out of the box due to Nvidia drivers in the ZFSBootMenu initramfs. 
+Nvidia proprietary drivers often will not work on Project Trident out of the box due to their inclusion in the ZFSBootMenu initramfs after install of them. Nouveau drivers are also in the initramfs too and could cause problems as well.
 
 **Solution:** To fix this, create `/etc/zfsbootmenu/dracut.conf.d/nvidia.conf` with a line with these contents: `omit_drivers+=" nouveau nvidia "`. Then do `sudo generate-zbm` and reboot.
 
