@@ -29,7 +29,7 @@ now copy and paste the following into the file;
 # /bin/zfs snapshot -r trident/home@`date +"%F"-"%H":"%M"`
 ## working -  /home/$USER
 # replace john with your user name
-/bin/zfs snapshot -r trident/home/john@`date +"%F"-"%H":"%M"`
+/bin/zfs snapshot -r trident/home/<user>@`date +"%F"-"%H":"%M"`
 ```
 
 Note there are two options. 1 for all of `~/HOME`, the other for your users `~/HOME` only. Save the file  and close
@@ -40,10 +40,10 @@ now type;
 sudo lte /var/spool/cron/root
 ```
 
-Copy and paste the following (replace *john* with your user name);
+Copy and paste the following (replace *<user>* with your user name);
 
 ```
-0 0,2,4,6,8,10,12,14,16,18,20,22 * * * /usr/home/john/bin/snapshot.sh
+0 0,2,4,6,8,10,12,14,16,18,20,22 * * * /usr/home/<user>/bin/snapshot.sh
 0 3 * * * /bin/zfs-prune-snapshots -v  1w trident/home >> /var/log/snapshot.log
 ```
 
