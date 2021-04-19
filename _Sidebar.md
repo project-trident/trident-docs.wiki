@@ -9,6 +9,7 @@
 ### Terminal-based Configuration
 * [Firewall](Firewall---open-port)
 * [System Updates](Performing-System-Updates-(CLI))
+* [NitroKey & LibremKey](Nitro-Key,-Librem-Key-setup)
 ### Graphical Configuration
 * [Networking](trident-networkmgr)
 ### ZFS References
