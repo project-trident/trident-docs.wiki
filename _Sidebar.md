@@ -16,6 +16,7 @@
 * [ZFS Snapshots and Pruning](zfs-snapshot-and-pruning)
 * [ZFS Send and Receive](A-quick---dirty-zfs-send-&-receive-(back-and-restore))
 * [Exporting/Importing Datasets](Exporting-and-Importing-a-user-dataset-onto-another-machine)
+* [Moving Default Home Directory to a Separate Drive](Move-Default-Home-Directory-to-a-New-ZFS-Pool-on-a-Separate-Drive)
 ### General How-To's
 * [Changing a file Ownership](Changing-default-uuid)
 * [Converting an install to PT](Converting-an-install-to-Project-Trident)
