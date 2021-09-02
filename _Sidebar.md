@@ -21,3 +21,4 @@
 * [Changing a file Ownership](Changing-default-uuid)
 * [Converting an install to PT](Converting-an-install-to-Project-Trident)
 * [Get German Keyboard with English Interface](Get-German-keyboard-with-English-user-interface)
+* [Jack Audio Server replaces PulseAudio and Pipewire](Jack-Audio-Server-replaces-PulseAudio-and-Pipewire)
