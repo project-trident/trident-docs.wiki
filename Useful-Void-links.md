@@ -22,5 +22,5 @@ https://vm1.a-mci-us.m.voidlinux.org/docs/config/services/index.html
 
 Getting help with void linux
 1. https://twitter.com/voidlinux
-2. irc.libera.chat/#voidlinux
-3. https://www.reddit.com/r/voidlinux/
+2. https://www.reddit.com/r/voidlinux/
+3. visit the #voidlinux IRC channel on libera.chat
