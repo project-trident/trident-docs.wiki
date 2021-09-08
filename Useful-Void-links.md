@@ -8,7 +8,7 @@ https://flatpak.org/setup/Void%20Linux/
 
 https://wiki.voidlinux.org/Rosetta_stone
 
-https://wiki.voidlinux.org/XBPS
+https://docs.voidlinux.org/xbps/index.html
 
 https://wiki.voidlinux.org/Frequently_Asked_Questions
 
