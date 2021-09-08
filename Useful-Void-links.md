@@ -14,10 +14,13 @@ https://wiki.voidlinux.org/Frequently_Asked_Questions
 
 https://docs.voidlinux.org/
 
-https://wiki.voidlinux.org/Mailing_List
-
 https://wiki.voidlinux.org/Network_Configuration
 
 http://www.troubleshooters.com/linux/void/voidtips.htm
 
 https://vm1.a-mci-us.m.voidlinux.org/docs/config/services/index.html
+
+Getting help with void linux
+1. https://twitter.com/voidlinux
+2. irc.libera.chat/#voidlinux
+3. https://www.reddit.com/r/voidlinux/
